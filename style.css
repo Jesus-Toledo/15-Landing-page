@@ -1,0 +1,95 @@
+:root {
+
+    /* 🎨 Colores principales */
+    --color-primary: #2563EB;
+    --color-primary-hover: #1E40AF;
+  
+    /* 🎨 Colores secundarios */
+    --color-secondary: #1E40AF;
+    --color-secondary-light: #3B82F6;
+  
+    /* 🎨 Color de acento */
+    --color-accent: #BC4800;
+    --color-accent-light: #D97706;
+  
+    /* 🎨 Neutros */
+    --color-bg: #F5F7FA;
+    --color-surface: #FFFFFF;
+    --color-border: #D9DCE3;
+  
+    /* 📝 Texto */
+    --color-text: #1F2937;
+    --color-text-light: #757681;
+    --color-text-muted: #9CA3AF;
+  
+    /* 🔲 Sombras */
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+    --shadow-lg: 0 8px 20px rgba(0,0,0,0.12);
+  
+    /* 📏 Espaciado */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2.5rem;
+    --spacing-xl: 4rem;
+  
+    /* 🔘 Bordes */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+  
+    /* 🔤 Tipografía */
+    --font-main: "Inter", sans-serif;
+
+    /*Botones*/
+    /* Primario */
+--btn-primary-bg: #2563EB;
+--btn-primary-text: #FFFFFF;
+
+/* Secundario */
+--btn-secondary-bg: #FFFFFF;
+--btn-secondary-text: #1F2937;
+--btn-secondary-border: #D9DCE3;
+
+/* Invertido */
+--btn-inverted-bg: #1F2937;
+--btn-inverted-text: #FFFFFF;
+
+/* Outline */
+--btn-outline-bg: transparent;
+--btn-outline-border: #D9DCE3;
+--btn-outline-text: #1F2937;
+  
+  }
+
+  h1 {
+    font-size: 3rem;
+    font-weight: 700;
+  }
+  
+  h2 {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  
+  h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+  
+  p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-main);
+  }
